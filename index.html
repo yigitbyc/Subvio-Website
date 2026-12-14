@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Subvio — Gününüzü Bir Odak Rotasına Dönüştürün</title>
+  <meta name="description" content="Subvio; günlük görevlerinizi başlangıç saati ve mola bloklarıyla gerçekçi bir odak rotasına dönüştüren, tam ekran sürüş sahneli ve çevrimdışı çalışan sakin görev planlama ve odak zamanlayıcı uygulamasıdır.">
+  <meta name="theme-color" content="#E7EFFA">
+  <meta name="color-scheme" content="light">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Subvio">
+  <meta property="og:title" content="Subvio — Gününüzü Bir Odak Rotasına Dönüştürün">
+  <meta property="og:description" content="Görevlerinizi tek dokunuşla mola bloklu bir günlük rotaya dönüştürün, sakin sürüş sahnesi eşliğinde odaklanın ve ekran kilitliyken bile zamanınızı takip edin.">
+  <meta property="og:image" content="assets/logo/subvio-icon.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Subvio — Gününüzü Bir Odak Rotasına Dönüştürün">
+  <meta name="twitter:description" content="Sakin planlama, kesintisiz odak. Hesap gerektirmez, tamamen cihazınızda çalışır.">
+  <meta name="twitter:image" content="assets/logo/subvio-icon.png">
+
+  <link rel="icon" type="image/png" href="assets/logo/subvio-logo.png">
+  <link rel="apple-touch-icon" href="assets/logo/subvio-logo.png">
+
+  <!-- Subvio Typography: Outfit (Display) + DM Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#ana-icerik">İçeriğe geç</a>
+
+  <!-- Navigasyon -->
+  <header class="site-header" id="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#anasayfa" aria-label="Subvio Ana Sayfa">
+        <img class="brand__logo" src="assets/logo/subvio-logo.png" alt="Subvio logosu" width="38" height="38">
+        <span class="brand__name">Subvio</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Ana gezinme">
+        <a class="nav-links__item" href="#anasayfa">Ana Sayfa</a>
+        <a class="nav-links__item" href="#ozellikler">Özellikler</a>
+        <a class="nav-links__item" href="#uygulama">Uygulama</a>
+        <a class="nav-links__item" href="#sss">Sıkça Sorulan Sorular</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn--primary btn--sm" href="#indir" data-download-cta>Uygulamayı İndir</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobil Açılır Menü -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-menu__nav" aria-label="Mobil gezinme">
+        <a class="mobile-menu__link" href="#anasayfa">Ana Sayfa</a>
+        <a class="mobile-menu__link" href="#ozellikler">Özellikler</a>
+        <a class="mobile-menu__link" href="#uygulama">Uygulama</a>
+        <a class="mobile-menu__link" href="#sss">Sıkça Sorulan Sorular</a>
+        <a class="btn btn--primary mobile-menu__cta" href="#indir" data-download-cta>Uygulamayı İndir</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="ana-icerik">
+    <!-- B. Hero Alanı -->
+    <section class="hero" id="anasayfa">
+      <div class="hero__atmosphere" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <div class="hero__brand-pill hero-enter" style="--delay: 0ms">
+            <img src="assets/logo/subvio-logo.png" alt="" width="24" height="24" aria-hidden="true">
+            <span>Subvio v1.0 · Android</span>
+          </div>
+
+          <h1 class="hero__title hero-enter" style="--delay: 70ms">
+            Gününüzü bir odak rotasına dönüştürün.
+          </h1>
+
+          <p class="hero__subtitle hero-enter" style="--delay: 140ms">
+            Görevlerinizi tek dokunuşla mola bloklu bir günlük rotaya çevirin, sakin sürüş sahnesi eşliğinde odaklanın ve ekran kilitliyken bile zamanınızı zahmetsizce takip edin.
+          </p>
+
+          <div class="hero__actions hero-enter" style="--delay: 210ms">
+            <a class="btn btn--primary btn--lg" href="#indir" data-download-cta>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+              <span>Uygulamayı İndir</span>
+            </a>
+            <a class="btn btn--glass btn--lg" href="#ozellikler">
+              <span>Özellikleri Keşfet</span>
+            </a>
+          </div>
+
+          <ul class="hero__facts hero-enter" style="--delay: 280ms" aria-label="Temel özellik özeti">
+            <li>Hesap gerektirmez</li>
+            <li>Cihaz içi çevrimdışı yapı</li>
+            <li>Yaklaşık 3,8 MB</li>
+            <li>Türkçe ve İngilizce</li>
+          </ul>
+        </div>
+
+        <!-- 3'lü Gerçek Uygulama Telefon Kompozisyonu -->
+        <div class="hero__stage hero-enter" style="--delay: 220ms" aria-label="Subvio gerçek uygulama ekranları">
+          <figure class="phone phone--side phone--left" data-parallax="0.06">
+            <div class="phone__frame">
+              <div class="phone__notch" aria-hidden="true"></div>
+              <div class="phone__screen">
+                <img src="assets/screenshots/home-cockpit.png" alt="Subvio Ana Sayfa ekranı: Sıradaki Durak kartı ve günlük ilerleme özeti" width="382" height="843" decoding="async">
+              </div>
+            </div>
+          </figure>
+
+          <figure class="phone phone--main" data-parallax="-0.03">
+            <div class="phone__frame">
+              <div class="phone__notch" aria-hidden="true"></div>
+              <div class="phone__screen">
+                <img src="assets/screenshots/focus-timer-scene.png" alt="Subvio Odak Zamanlayıcı ekranı: 35 dakikalık geri sayım ve perspektif sürüş sahnesi" width="379" height="845" fetchpriority="high" decoding="async">
+              </div>
+            </div>
+          </figure>
+
+          <figure class="phone phone--side phone--right" data-parallax="0.08">
+            <div class="phone__frame">
+              <div class="phone__notch" aria-hidden="true"></div>
+              <div class="phone__screen">
+                <img src="assets/screenshots/daily-route-timeline.png" alt="Subvio Rota Çizelgesi ekranı: saat bloklu duraklar ve dinlenme molaları" width="383" height="843" decoding="async">
+              </div>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. Subvio Hakkında -->
+    <section class="section about" id="hakkinda">
+      <div class="container">
+        <div class="about__layout reveal">
+          <div class="about__lead">
+            <h2 class="section-title">Gününüzü listelemeyin, gerçekçi bir rotaya çevirin.</h2>
+          </div>
+          <div class="about__body">
+            <p class="lead-text">
+              Çoğu yapılacaklar listesi gün boyu uzar ama hangisine ne zaman başlayacağınızı söylemez. Subvio; görev planlamayı, mola hesaplı günlük zaman çizelgesini ve görsel odak zamanlayıcısını tek bir sakin, reklamsız uygulamada birleştirir.
+            </p>
+            <div class="about__pillars">
+              <div class="pillar">
+                <h3>Tek bakışta netlik</h3>
+                <p>Uzun listeler yerine o an odaklanmanız gereken tek durağı ve günlük ilerleme yüzdenizi görün.</p>
+              </div>
+              <div class="pillar">
+                <h3>Sürdürülebilir odak</h3>
+                <p>Her görevin süresini koruyan akıllı mola aralıklarıyla zihinsel yorgunluğu azaltın.</p>
+              </div>
+              <div class="pillar">
+                <h3>Tam gizlilik</h3>
+                <p>Kayıt, şifre ve bulut zorunluluğu yok. Tüm görevleriniz yalnızca kendi cihazınızda kalır.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Özellikler (Farklı Görsel Kompozisyonlar) -->
+    <section class="section features" id="ozellikler">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title">Sakin planlama, kesintisiz odak.</h2>
+          <p class="section-desc">Her ekran tek bir amaca hizmet eder: karmaşayı azaltmak ve sıradaki durağınıza odaklanmanızı kolaylaştırmak.</p>
+        </header>
+
+        <!-- Özellik 1: Ana Sayfa ve Görev Yönetimi (Metin Sol, Görsel Sağ) -->
+        <article class="feature-split reveal">
+          <div class="feature-split__content">
+            <h3 class="feature-title">Sıradaki Durak kokpiti ve düzenli görev yönetimi</h3>
+            <p class="feature-text">
+              Uygulamayı açtığınızda uzun listeler yerine o an odaklanmanız gereken tek durağı, günlük ilerleme yüzdenizi ve kalan sürenizi görürsünüz. Görevlerinizi başlık, açıklama, süre ve saat aralığıyla saniyeler içinde ekleyin; <strong>Izgara (Bento)</strong> veya <strong>Liste</strong> görünümünde filtreleyerek yönetin.
+            </p>
+            <ul class="feature-list">
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span>Süre ile başlangıç/bitiş saatleri arasında çift yönlü otomatik hesaplama</span>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span>Tümü, Kalan ve Biten filtreleriyle anında sadeleştirme</span>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span>Her duraktan tek dokunuşla doğrudan odak seansına geçiş</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="feature-split__media feature-split__media--pair">
+            <figure class="phone phone--feature">
+              <div class="phone__frame">
+                <div class="phone__notch" aria-hidden="true"></div>
+                <div class="phone__screen">
+                  <img src="assets/screenshots/daily-route-tasks.png" alt="Subvio Günlük Rota Görevler sekmesi: Bento kart görünümü, filtreler ve odak butonları" width="381" height="841" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </figure>
+          </div>
+        </article>
+
+        <!-- Özellik 2: Günlük Rota ve Otomatik Planlayıcı (Görsel Sol, Metin Sağ) -->
+        <article class="feature-split feature-split--reverse feature-split--highlight reveal">
+          <div class="feature-split__media feature-split__media--dual">
+            <figure class="phone phone--dual-back">
+              <div class="phone__frame">
+                <div class="phone__notch" aria-hidden="true"></div>
+                <div class="phone__screen">
+                  <img src="assets/screenshots/auto-route-planner.png" alt="Subvio Otomatik Rota Oluşturucu modalı: başlangıç saati, mola çipleri ve görev süreleri" width="384" height="842" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </figure>
+            <figure class="phone phone--dual-front">
+              <div class="phone__frame">
+                <div class="phone__notch" aria-hidden="true"></div>
+                <div class="phone__screen">
+                  <img src="assets/screenshots/daily-route-timeline.png" alt="Subvio Rota Zaman Çizelgesi: 09:30 - 15:05 arası duraklar ve mola aralıkları" width="383" height="843" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </figure>
+          </div>
+
+          <div class="feature-split__content">
+            <h3 class="feature-title">Tek dokunuşla akıllı Günlük Rota ve otomatik molalar</h3>
+            <p class="feature-text">
+              Listeler yalnızca ne yapacağınızı söyler; <strong>Günlük Rota</strong> ne zaman yapacağınızı ve ne zaman dinleneceğinizi gösterir. Başlangıç saatinizi ve mola sürenizi (<code>5, 10 veya 15 dk</code>) seçin; Subvio her görevin kendi süresini koruyarak çakışmasız zaman çizelgenizi canlı olarak hesaplasın.
+            </p>
+            <ul class="feature-list">
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span>Göreve özel süreleri koruma veya tek tıkla 25 / 45 / 50 dk eşitleme</span>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span>Görev sırasını ve sürelerini canlı bitiş saati önizlemesiyle düzenleme</span>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span>Durak tamamlandığında sıradaki mola süresini otomatik başlatma</span>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Özellik 3: Odak Zamanlayıcı ve Sürüş Sahnesi (Metin Sol, Görsel Sağ) -->
+        <article class="feature-split reveal">
+          <div class="feature-split__content">
+            <h3 class="feature-title">Sürüş sahnesiyle görsel odak zamanlayıcısı</h3>
+            <p class="feature-text">
+              Monoton geri sayım rakamları yerine seans ilerledikçe yolda ilerleyen turuncu araç, şehir silüeti ve yeşil park manzarasıyla odaklanmayı somut bir yolculuğa dönüştürün. Göreve bağlı çalışabilir veya <strong>Bağımsız Odak</strong> modunda <code>1–180 dk</code> arası serbest sayaç başlatabilirsiniz.
+            </p>
+            <div class="feature-chips" aria-label="Zamanlayıcı öne çıkanları">
+              <span class="chip">Tam ekran sürüş modu</span>
+              <span class="chip">Plakada kullanıcı adı</span>
+              <span class="chip">15–60 dk hızlı seçenekler</span>
+              <span class="chip">Yumuşak varış tınısı</span>
+            </div>
+          </div>
+
+          <div class="feature-split__media">
+            <figure class="phone phone--feature phone--stage-glow">
+              <div class="phone__frame">
+                <div class="phone__notch" aria-hidden="true"></div>
+                <div class="phone__screen">
+                  <img src="assets/screenshots/focus-timer-scene.png" alt="Subvio Odak Zamanlayıcı tam ekran sürüş sahnesi" width="379" height="845" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </figure>
+          </div>
+        </article>
+
+        <!-- Özellik 4: Kilit Ekranı Bildirimleri ve Yerel Mimari (Özel Asimetrik Blok) -->
+        <div class="feature-band reveal">
+          <div class="feature-band__notif">
+            <div class="notif-preview" aria-label="Android kilit ekranı canlı bildirim önizlemesi">
+              <div class="notif-preview__head">
+                <div class="notif-preview__app">
+                  <img src="assets/logo/subvio-logo.png" alt="" width="20" height="20" aria-hidden="true">
+                  <span>Subvio</span>
+                  <span class="notif-preview__dot" aria-hidden="true"></span>
+                  <span>Aktif Sayaç</span>
+                </div>
+                <span class="notif-preview__time">Canlı</span>
+              </div>
+              <div class="notif-preview__title">24:18 · Odaklanılıyor</div>
+              <p class="notif-preview__body">TYT Matematik Branş Denemesi · %52</p>
+              <div class="notif-preview__track" aria-hidden="true">
+                <span class="notif-preview__fill"></span>
+              </div>
+              <div class="notif-preview__actions" aria-hidden="true">
+                <span>Duraklat</span>
+                <span>Bitir</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-band__copy">
+            <h3 class="feature-title">Ekran kilitliyken bile kesintisiz odak takibi</h3>
+            <p class="feature-text">
+              Android'in yerel ön plan servisi (<code>Foreground Service</code>), canlı <code>Chronometer</code> sayacı ve sistem alarmı (<code>AlarmManager</code>) sayesinde uygulamadan çıksanız veya ekranı kilitleseniz bile geri sayım durmaz. Bildirim üzerinden tek dokunuşla duraklatın, devam edin veya bitirin.
+            </p>
+            <div class="spec-row">
+              <div class="spec-item">
+                <strong>Çift Bildirim Kanalı</strong>
+                <span>Sessiz aktif sayaç ve titreşimli bitiş uyarısı</span>
+              </div>
+              <div class="spec-item">
+                <strong>Yeniden Başlatma Koruması</strong>
+                <span>Cihaz kapansa bile aktif seans durumu korunur</span>
+              </div>
+              <div class="spec-item">
+                <strong>Liquid Glass &amp; TR / EN</strong>
+                <span>Akışkan cam tasarım ve anında dil değişimi</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. Uygulama Ekranları (İnteraktif Vitrin) -->
+    <section class="section showcase" id="uygulama">
+      <div class="container">
+        <div class="showcase__head reveal">
+          <div>
+            <h2 class="section-title">Gerçek uygulama ekranları</h2>
+            <p class="section-desc">Subvio'nun gün boyu kullandığınız tüm ana ekranlarını yakından inceleyin.</p>
+          </div>
+          <div class="showcase__controls" aria-label="Ekran kaydırma kontrolleri">
+            <button class="icon-circle" id="gallery-prev" type="button" aria-label="Önceki ekran">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="icon-circle" id="gallery-next" type="button" aria-label="Sonraki ekran">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="showcase__track" id="showcase-track" tabindex="0" aria-label="Subvio ekran görüntüleri galerisi">
+          <article class="showcase__item">
+            <figure class="phone phone--gallery">
+              <div class="phone__frame">
+                <div class="phone__notch" aria-hidden="true"></div>
+                <div class="phone__screen">
+                  <img src="assets/screenshots/home-cockpit.png" alt="Ana Sayfa Odak Kokpiti ekran görüntüsü" width="382" height="843" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </figure>
+            <div class="showcase__caption">
+              <h3>Ana Sayfa Kokpiti</h3>
+              <p>Sıradaki durak, günlük ilerleme yüzdesi ve ilk 5 görevin hızlı akışı.</p>
+            </div>
+          </article>
+
+          <article class="showcase__item">
+            <figure class="phone phone--gallery">
+              <div class="phone__frame">
+                <div class="phone__notch" aria-hidden="true"></div>
+                <div class="phone__screen">
+                  <img src="assets/screenshots/daily-route-tasks.png" alt="Günlük Rota Görevler sekmesi ekran görüntüsü" width="381" height="841" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </figure>
+            <div class="showcase__caption">
+              <h3>Görev Yönetimi</h3>
+              <p>Izgara ve liste görünümü, durum filtreleri ve tek dokunuşla odaklanma.</p>
+            </div>
+          </article>
+
+          <article class="showcase__item">
+            <figure class="phone phone--gallery">
+              <div class="phone__frame">
+                <div class="phone__notch" aria-hidden="true"></div>
+                <div class="phone__screen">
+                  <img src="assets/screenshots/auto-route-planner.png" alt="Otomatik Rota Oluşturucu modalı ekran görüntüsü" width="384" height="842" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </figure>
+            <div class="showcase__caption">
+              <h3>Otomatik Rota Planlayıcı</h3>
+              <p>Başlangıç saati, mola seçimi, görev sıralaması ve canlı süre hesabı.</p>
+            </div>
+          </article>
+
+          <article class="showcase__item">
+            <figure class="phone phone--gallery">
+              <div class="phone__frame">
+                <div class="phone__notch" aria-hidden="true"></div>
+                <div class="phone__screen">
+                  <img src="assets/screenshots/daily-route-timeline.png" alt="Rota Zaman Çizelgesi ekran görüntüsü" width="383" height="843" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </figure>
+            <div class="showcase__caption">
+              <h3>Rota Zaman Çizelgesi</h3>
+              <p>Numaralı duraklar, saat aralıkları ve kahve ikonlu mola blokları.</p>
+            </div>
+          </article>
+
+          <article class="showcase__item">
+            <figure class="phone phone--gallery">
+              <div class="phone__frame">
+                <div class="phone__notch" aria-hidden="true"></div>
+                <div class="phone__screen">
+                  <img src="assets/screenshots/focus-timer-scene.png" alt="Odak Zamanlayıcı Sürüş Sahnesi ekran görüntüsü" width="379" height="845" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </figure>
+            <div class="showcase__caption">
+              <h3>Odak Sürüş Sahnesi</h3>
+              <p>Görevli veya bağımsız odak modu ve tam ekran perspektif yolculuk.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. Kullanıcı Deneyimi (Gerçek Kullanım Akışı) -->
+    <section class="section flow" id="nasil-calisir">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title">30 saniyede kurulum, gün boyu sakin akış.</h2>
+          <p class="section-desc">Kayıt ekranı veya karmaşık kurulumlar olmadan dört adımda odak rotanıza başlayın.</p>
+        </header>
+
+        <ol class="flow-steps reveal">
+          <li class="flow-step">
+            <span class="flow-step__num" aria-hidden="true">1</span>
+            <h3>Kişisel temponu seç</h3>
+            <p>İlk açılışta dilini, adını, avatarını ve odak temponu (<code>25/5</code>, <code>45/10</code> veya <code>60/15 dk</code>) belirle.</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-step__num" aria-hidden="true">2</span>
+            <h3>Günlük görevlerini ekle</h3>
+            <p>Her ekrandaki <code>+</code> butonuyla görevini yaz, hızlı süre çipini seç; saat aralıkları otomatik dolsun.</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-step__num" aria-hidden="true">3</span>
+            <h3>Otomatik rotanı kur</h3>
+            <p>Başlangıç saatini ve mola süreni seçerek çakışmasız günlük zaman çizelgeni tek dokunuşta oluştur.</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-step__num" aria-hidden="true">4</span>
+            <h3>Yola çık ve odağını koru</h3>
+            <p>Sürüş sahnesinde odaklan; süre bittiğinde otomatik mola başlasın, ekran kilitlense de sayacın sürsün.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- G. Sıkça Sorulan Sorular -->
+    <section class="section faq" id="sss">
+      <div class="container container--narrow">
+        <header class="section-head reveal">
+          <h2 class="section-title">Sıkça sorulan sorular</h2>
+          <p class="section-desc">Subvio'nun çalışma mantığı, gizlilik yaklaşımı ve Android uyumluluğu hakkında merak edilenler.</p>
+        </header>
+
+        <div class="accordion reveal" id="faq-accordion">
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button class="accordion__trigger" type="button" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+                <span>Subvio kullanmak için hesap açmam gerekiyor mu?</span>
+                <svg class="accordion__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path class="accordion__plus-v" d="M12 5v14"/></svg>
+              </button>
+            </h3>
+            <div class="accordion__panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="accordion__body">
+                Hayır. Subvio kayıt, giriş veya e-posta gerektirmez. Uygulamayı açtığınız anda adınızı ve odak temponuzu seçip hemen kullanmaya başlayabilirsiniz.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+                <span>İnternet olmadan çalışır mı?</span>
+                <svg class="accordion__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path class="accordion__plus-v" d="M12 5v14"/></svg>
+              </button>
+            </h3>
+            <div class="accordion__panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <div class="accordion__body">
+                Evet. Subvio Android uygulaması tüm arayüzü ve verileri cihaz içinde tutar; görevleriniz, günlük rotanız, profiliniz ve zamanlayıcınız internet bağlantısı olmadan çalışır.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+                <span>Telefonun ekranını kilitlersem veya başka uygulamaya geçersem sayaç durur mu?</span>
+                <svg class="accordion__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path class="accordion__plus-v" d="M12 5v14"/></svg>
+              </button>
+            </h3>
+            <div class="accordion__panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <div class="accordion__body">
+                Hayır. Android sürümünde Subvio yerel ön plan servisi (Foreground Service) ve sistem alarmı (AlarmManager) kullanır. Ekran kilitliyken bile bildirim panelinde canlı geri sayım devam eder ve süre bittiğinde bildirim alırsınız.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+                <span>Görev oluşturmadan sadece Pomodoro sayacı olarak kullanabilir miyim?</span>
+                <svg class="accordion__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path class="accordion__plus-v" d="M12 5v14"/></svg>
+              </button>
+            </h3>
+            <div class="accordion__panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <div class="accordion__body">
+                Evet. Zamanlayıcı ekranındaki Bağımsız Odak modu ile görev eklemeden 15, 25, 30, 45, 50, 60 dk hızlı seçeneklerden birini veya 1–180 dk arası dilediğiniz süreyi başlatabilirsiniz.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
+                <span>Verilerim nerede saklanıyor?</span>
+                <svg class="accordion__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path class="accordion__plus-v" d="M12 5v14"/></svg>
+              </button>
+            </h3>
+            <div class="accordion__panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <div class="accordion__body">
+                Tüm verileriniz yalnızca kendi cihazınızda (localStorage ve Android yerel depolama) tutulur. Harici sunuculara aktarılmaz.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="faq-panel-6" id="faq-btn-6">
+                <span>Hangi dilleri ve Android sürümlerini destekliyor?</span>
+                <svg class="accordion__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path class="accordion__plus-v" d="M12 5v14"/></svg>
+              </button>
+            </h3>
+            <div class="accordion__panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              <div class="accordion__body">
+                Subvio tam Türkçe ve İngilizce dil desteğine sahiptir; Ayarlar ekranından tek dokunuşla değiştirilebilir. Android 8.0 (API 26) ve üzeri tüm modern Android cihazlarla uyumludur.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. İndirme Alanı -->
+    <section class="section download" id="indir">
+      <div class="container">
+        <div class="download-card reveal">
+          <div class="download-card__atmosphere" aria-hidden="true"></div>
+          <div class="download-card__inner">
+            <img class="download-card__logo" src="assets/logo/subvio-logo.png" alt="Subvio uygulama ikonu" width="76" height="76" loading="lazy" decoding="async">
+            <h2 class="download-card__title">Bugünün ilk durağını şimdi oluşturun.</h2>
+            <p class="download-card__desc">
+              Karmaşık kurulumlar olmadan 30 saniyede gününüzü planlayın ve sakin bir odak seansına başlayın.
+            </p>
+
+            <div class="download-card__actions">
+              <a class="btn btn--play" id="google-play-btn" href="#indir" data-play-link>
+                <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="currentColor" d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1zm12.5 12.6-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zm-3.2 1.6L16 13.4l-3.1-3.1-9.2 9.2c.3.4.9.4 1.6 0l7.6-4.3zm0-9-7.6-4.3c-.7-.4-1.3-.3-1.6 0l9.2 9.2 3.1-3.1-3.1-1.8z"/>
+                </svg>
+                <span class="btn--play__text">
+                  <small>Android için</small>
+                  <strong>Google Play</strong>
+                </span>
+              </a>
+            </div>
+
+            <p class="download-card__status" id="download-status" role="status" aria-live="polite" hidden></p>
+
+            <p class="download-card__meta">
+              Hesap gerektirmez · Çevrimdışı çalışır · Yaklaşık 3,8 MB · Android 8.0+
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- I. Minimal Footer -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="brand" href="#anasayfa" aria-label="Subvio başa dön">
+          <img class="brand__logo" src="assets/logo/subvio-logo.png" alt="Subvio logosu" width="32" height="32" loading="lazy">
+          <span class="brand__name">Subvio</span>
+        </a>
+        <p class="footer__desc">
+          Günlük görevlerinizi sakin, görsel ve zaman bloklu bir odak rotasına dönüştüren Android uygulaması.
+        </p>
+      </div>
+
+      <div class="footer__links" aria-label="Yasal ve iletişim bilgileri">
+        <button class="footer__link" type="button" data-info-modal="privacy">Gizlilik Politikası</button>
+        <button class="footer__link" type="button" data-info-modal="terms">Kullanım Koşulları</button>
+        <button class="footer__link" type="button" data-info-modal="contact">İletişim</button>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; <span id="current-year">2026</span> Subvio. Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+
+  <!-- Doğrulanmış Bilgi Penceresi (Sahte sayfa yönlendirmesi yerine dürüst bilgilendirme) -->
+  <dialog class="info-dialog" id="info-dialog" aria-labelledby="info-dialog-title">
+    <div class="info-dialog__panel">
+      <div class="info-dialog__head">
+        <h2 class="info-dialog__title" id="info-dialog-title"></h2>
+        <button class="icon-circle icon-circle--sm" id="info-dialog-close" type="button" aria-label="Pencereyi kapat">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div class="info-dialog__body" id="info-dialog-body"></div>
+    </div>
+  </dialog>
+
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/animations.js"></script>
+</body>
+</html>

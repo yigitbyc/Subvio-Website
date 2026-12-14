@@ -1,0 +1,84 @@
+/* ==========================================================================
+   SUBVIO — APPLE-STYLE AKICI ANİMASYONLAR VE MİKRO ETKİLEŞİMLER
+   Yalnızca compositor dostu özellikler (transform, opacity).
+   ========================================================================== */
+
+/* Hero yumuşak açılış dizisi */
+.hero-enter {
+  opacity: 0;
+  transform: translateY(16px);
+  animation: subvio-hero-in 700ms var(--ease-out) forwards;
+  animation-delay: var(--delay, 0ms);
+}
+
+@keyframes subvio-hero-in {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scroll reveal (JS hazır değilse görünür kalır; .has-reveal-js ile tetiklenir) */
+html.has-reveal-js .reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 640ms var(--ease-out),
+    transform 640ms var(--ease-out);
+}
+
+html.has-reveal-js .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Telefon maketlerinde hafif hover derinliği (yalnızca işaretçi cihazlarda) */
+@media (hover: hover) and (pointer: fine) {
+  .phone__frame {
+    transition: transform 420ms var(--ease-out), box-shadow 420ms var(--ease-out);
+  }
+
+  .phone:hover .phone__frame {
+    transform: translateY(-4px);
+    box-shadow:
+      inset 0 1px 1px rgba(255, 255, 255, 0.3),
+      inset 0 -1px 2px rgba(0, 0, 0, 0.5),
+      0 34px 70px -22px rgba(15, 23, 42, 0.38),
+      0 8px 22px -8px rgba(15, 23, 42, 0.16);
+  }
+}
+
+/* Erişilebilirlik: Hareket azaltma */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-enter,
+  html.has-reveal-js .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Erişilebilirlik: Saydamlık azaltma */
+@media (prefers-reduced-transparency: reduce) {
+  .nav-shell,
+  .site-header.is-scrolled .nav-shell,
+  .mobile-menu,
+  .btn--glass,
+  .notif-preview {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    background: #FFFFFF !important;
+  }
+}

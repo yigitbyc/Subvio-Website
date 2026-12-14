@@ -1,0 +1,218 @@
+/* ==========================================================================
+   SUBVIO — DUYARLI (RESPONSIVE) YERLEŞİM
+   Tablet (<= 1024px) ve Mobil (<= 768px / <= 480px) özel uyarlamalar
+   ========================================================================== */
+
+/* ---------- Tablet (<= 1024px) ---------- */
+@media (max-width: 1024px) {
+  .hero__stage {
+    gap: 16px;
+  }
+
+  .phone--main {
+    width: 264px;
+  }
+
+  .phone--side {
+    width: 214px;
+  }
+
+  .about__layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .feature-split {
+    gap: 40px;
+  }
+
+  .feature-split__media--dual {
+    min-height: 460px;
+  }
+
+  .phone--dual-back {
+    width: 204px;
+    transform: translate(-18px, -12px);
+  }
+
+  .phone--dual-front {
+    width: 216px;
+    margin-left: -68px;
+  }
+
+  .feature-band {
+    grid-template-columns: 1fr;
+  }
+
+  .flow-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ---------- Mobil (<= 768px) ---------- */
+@media (max-width: 768px) {
+  .site-header {
+    padding: 10px 14px;
+  }
+
+  .nav-shell {
+    height: 58px;
+    padding: 0 8px 0 12px;
+  }
+
+  .nav-links,
+  .nav-actions .btn {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .container {
+    padding-inline: 18px;
+  }
+
+  .hero {
+    padding-top: calc(var(--nav-height) + 28px);
+    padding-bottom: 36px;
+  }
+
+  .hero__actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  /* Mobilde 3'lü kompozisyon yerine ana telefon önde, yan telefonlar taşmadan kompakt */
+  .hero__stage {
+    margin-top: 36px;
+    gap: 0;
+  }
+
+  .phone--side {
+    display: none;
+  }
+
+  .phone--main {
+    width: min(278px, 78vw);
+  }
+
+  .about__pillars {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .feature-split {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-block: 40px;
+  }
+
+  .feature-split--reverse .feature-split__media {
+    order: 0;
+  }
+
+  .feature-split--highlight {
+    padding: 28px 20px;
+    border-radius: var(--radius-lg);
+  }
+
+  .phone--feature {
+    width: min(264px, 76vw);
+  }
+
+  .feature-split__media--dual {
+    min-height: auto;
+    padding-block: 10px;
+  }
+
+  .phone--dual-back {
+    width: min(176px, 48vw);
+    transform: translate(-6px, -10px);
+  }
+
+  .phone--dual-front {
+    width: min(186px, 50vw);
+    margin-left: -46px;
+    transform: translateY(12px);
+  }
+
+  .feature-band {
+    padding: 24px 18px;
+    border-radius: var(--radius-lg);
+  }
+
+  .feature-band__notif {
+    padding: 24px 16px;
+  }
+
+  .spec-row {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .showcase__head {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 24px;
+  }
+
+  .showcase__controls {
+    display: none;
+  }
+
+  .showcase__track {
+    gap: 18px;
+    padding-inline: 2px;
+  }
+
+  .showcase__item {
+    width: 236px;
+  }
+
+  .phone--gallery {
+    width: 224px;
+  }
+
+  .flow-steps {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .accordion__trigger {
+    font-size: 1.02rem;
+    padding: 18px 0;
+  }
+
+  .download-card {
+    border-radius: var(--radius-lg);
+    padding: 40px 20px;
+  }
+
+  .footer__inner {
+    flex-direction: column;
+    gap: 24px;
+  }
+}
+
+/* ---------- Küçük Ekranlar (<= 390px) ---------- */
+@media (max-width: 390px) {
+  .phone__frame {
+    padding: 8px;
+    border-radius: 36px;
+  }
+
+  .phone__screen {
+    border-radius: 28px;
+  }
+
+  .phone__notch {
+    width: 60px;
+    height: 15px;
+    top: 14px;
+  }
+}
